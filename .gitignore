@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Conda
+*.conda/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Recordings (optional - recordings may contain personal data)
+recordings/*.csv
+recordings/*.json
+recordings/*.pkl

@@ -1,0 +1,24 @@
+# mHand to LinkerHand Dashboard Dependencies
+# ==========================================
+
+# GUI框架
+PyQt5>=5.15.0
+
+# 科学计算
+numpy>=1.20.0
+scipy>=1.7.0
+
+# 3D物理引擎/渲染
+pybullet>=3.2.0
+
+# CAN总线通信 (LinkerHand机械手)
+python-can>=4.0.0
+python-can-candle    # Windows透明CAN设备(candle协议)支持
+
+# 串口通信 (可选，用于RS485 Modbus通信)
+pyserial>=3.5
+minimalmodbus>=2.0.1
+pymodbus>=3.0.0
+
+# PyYAML (LinkerHand SDK依赖)
+PyYAML>=6.0
