@@ -1,6 +1,6 @@
 # mHand数据手套到LinkerHand机械手映射程序
 
-将mHand动捕数据手套的手指动作实时映射到LinkerHand灵心桥机械手上。
+将mHand动捕数据手套的手指动作实时映射到LinkerHand灵心巧手机械手上。
 
 ## 项目结构
 
